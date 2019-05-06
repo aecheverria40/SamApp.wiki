@@ -1,6 +1,6 @@
 ## Nombre: HU 5 - Notificación de Confirmación Audiovisual
 ## Descripción:
-Yo como Encargado de Audiovisual , necesito Tener reportes diarios/semanales/mensuales , para Que el usuario visualice su reservación agendada.
+Yo como Encargado de Audiovisual , necesito Visualizar una Notificación de Confirmación(Sala, Hora, Fecha) , para saber que se realizó la reservación correctamente.
 ## Criterios de Aceptación:
 1. Dado un usuario que este en el modulo "Solicitar",si los campos no estan vacios cuando el usuario de click al boton SOLICITAR, se lanzara una notificacion de los datos introducidos por el usuario, guardar la reservacion y mostrarlo en el modulo Reservaciones.
 ## Ejemplo de Funcionamiento:
