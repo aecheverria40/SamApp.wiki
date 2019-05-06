@@ -1,7 +1,10 @@
 ## Nombre: HU-4 Fecha disponible Audiovisual
 ## Descripción:
-Yo como Encargado de Audiovisual , necesito Tener reportes diarios/semanales/mensuales , para Que el usuario visualice su reservación agendada.
+Yo como Encargado de Audiovisual, necesito Visualizar las horas disponibles, para poder escoger los horarios del sistema ya automatizado
 ## Criterios de Aceptación:
-1. Dado un usuario que este en el modulo "Solicitar",si los campos no estan vacios cuando el usuario de click al boton SOLICITAR, se lanzara una notificacion de los datos introducidos por el usuario, guardar la reservacion y mostrarlo en el modulo Reservaciones.
+1. Dado un usuario que este en el modulo "Solicitar",primero debe elegir audiviosual y el dia.
+2.  Dado un usuario que este en el modulo "Solicitar", a partir de los de los filtros anteriores se desplegaran en el siguiente campo de horas que estan disponibles para esa fecha de la sala escogida.
 ## Ejemplo de Funcionamiento:
-![n](https://user-images.githubusercontent.com/25162500/57219481-0c6ce800-6fad-11e9-9516-62d2c83db540.png)
+![audio](https://user-images.githubusercontent.com/25162500/57220677-1b559980-6fb1-11e9-9f54-984b40412ebf.png)
+![fecha2](https://user-images.githubusercontent.com/25162500/57220355-e09f3180-6faf-11e9-9a4d-aae8033b6430.png)
+![fecha1](https://user-images.githubusercontent.com/25162500/57220353-db41e700-6faf-11e9-969d-6d7013607677.png)
