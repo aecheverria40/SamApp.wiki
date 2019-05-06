@@ -1,1 +1,0 @@
-Desarrollar una aplicación móvil en el que los usuarios puedan elegir una fecha y hora equitativamente para reservar el uso de un audiovisual en el ITT (Tomás Aquino) y visualizar los proyectores disponibles.
