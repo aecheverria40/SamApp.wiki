@@ -7,7 +7,9 @@ Yo como Encargado de Audiovisual, necesito Visualizar las horas disponibles, par
 ## Ejemplo de Funcionamiento:
 ![audio](https://user-images.githubusercontent.com/25162500/57220677-1b559980-6fb1-11e9-9f54-984b40412ebf.png)
 _Primero se selecciona la audiovisual_
+
 ![fecha2](https://user-images.githubusercontent.com/25162500/57220355-e09f3180-6faf-11e9-9a4d-aae8033b6430.png)
 _Luego se selecciona la fecha_
+
 ![fecha1](https://user-images.githubusercontent.com/25162500/57220353-db41e700-6faf-11e9-969d-6d7013607677.png)
 _A partir de los datos introducidos se desplegaran las horas disponibles_
