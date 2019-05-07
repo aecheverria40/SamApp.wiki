@@ -8,4 +8,4 @@ Yo como Product owner, necesito Una base de datos, para Administrar recursos mul
 ## Ejemplo de Funcionamiento:
 
 ![bd](https://user-images.githubusercontent.com/25162500/57217148-ae3d0680-6fa6-11e9-8f18-6928840c61bb.jpg)
-_ base de datos en Firebase y pruebas con dummy data_
+_base de datos en Firebase y pruebas con dummy data_
