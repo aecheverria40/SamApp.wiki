@@ -7,4 +7,5 @@ Yo como Encargado de laboratorio, necesito Tener reportes, para Publicar recurso
 
 ## Ejemplo de Funcionamiento:
 ![reportepro](https://user-images.githubusercontent.com/25162500/57223109-c9fdd800-6fb9-11e9-81bc-781cab6a452c.png)
-para esto se debe investigar que recursos se tienen el laboratorio para llenar la bd.
+
+_se debe investigar que recursos se tienen el laboratorio para llenar la bd._
