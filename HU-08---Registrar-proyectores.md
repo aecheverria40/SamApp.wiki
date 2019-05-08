@@ -2,8 +2,8 @@
 ## Descripción:
 Yo como Encargado de laboratorio, necesito Registrar proyectores y equipo extra de equipo multimedia, para Tener un inventario disponible para prestar a los docentes.
 ## Criterios de Aceptación:
-1. Dado el administrador logueado, si el campo pensamiento no esta vacio;pueda dar de alta proyectores.
-2. Dado el administrador logueado, si el campo pensamiento esta vacio; da click en el boton guardar entonces mostrar un error:"!".
+1. Dado el administrador logueado, si los campos no estan vacio;pueda dar de alta proyectores.
+2. Dado el administrador logueado, si el campos estan vacio; da click en el boton guardar entonces mostrar un error:"!".
 ## Ejemplo de Funcionamiento:
 ![alta](https://user-images.githubusercontent.com/25162500/57222770-a38b6d00-6fb8-11e9-8b2a-7e2e02374128.jpg)
 _boton para dar de alta equipo multimedia_
